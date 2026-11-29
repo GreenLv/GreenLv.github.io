@@ -178,8 +178,11 @@ redirect_from:
 
 ## Reviewing Experiences
 
-- IEEE TMM
-- Taylor&Francis IJHCI
-- IEEE Communications Letters
-- IEEE Access
+- IEEE TMM (CCF A, JCR Q1)
+- IEEE TMC (CCF A, JCR Q1)
+- Taylor&Francis IJHCI (CCF B, JCR Q1)
+- Springer Nature Multimedia Systems (CCF C, JCR Q2)
+- IEEE Communications Letters (JCR Q2)
+- IEEE Access (JCR Q2)
+- Springer Nature Scientific Reports (JCR Q1)
 - ACM MobiCom Artifacts Evaluation

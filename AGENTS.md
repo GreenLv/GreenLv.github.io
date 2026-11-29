@@ -139,11 +139,17 @@ files, temporary generated variants, dependency caches, or `_site/`.
 
 ## Build and local preview
 
-Install dependencies when needed:
+Run `bundle check` to see whether the local dependencies are ready. In a fresh
+checkout, configure a persistent project-local bundle using the Bundler version
+in `Gemfile.lock`:
 
 ```sh
+bundle config --local path vendor/bundle
 bundle install
 ```
+
+Reuse `vendor/bundle/` across sessions and run `bundle install` when `bundle
+check` reports missing dependencies.
 
 Production build:
 
