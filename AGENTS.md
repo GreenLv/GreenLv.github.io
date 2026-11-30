@@ -48,7 +48,8 @@ Never edit `_site/`; it is generated and ignored by Git.
 - Preserve publication wording, author order, venues, metrics, links, news,
   research content, and Technical Impacts unless a content change is explicitly
   requested.
-- On the CV page, keep `Honors and Awards` before `Patents & Standards`.
+- On the CV page, keep `Honors and Awards` before the separate `Patents` and
+  `Standards & Drafts` sections.
 
 ## Homepage structure
 

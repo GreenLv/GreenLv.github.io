@@ -10,7 +10,8 @@ redirect_from:
 <nav class="cv-toc" aria-label="CV sections">
   <a href="#education">Education</a><span aria-hidden="true"> · </span>
   <a href="#honors-and-awards">Honors</a><span aria-hidden="true"> · </span>
-  <a href="#patents--standards">Patents</a><span aria-hidden="true"> · </span>
+  <a href="#patents">Patents</a><span aria-hidden="true"> · </span>
+  <a href="#standards-and-drafts">Standards &amp; Drafts</a><span aria-hidden="true"> · </span>
   <a href="#alumni">Alumni</a><span aria-hidden="true"> · </span>
   <a href="#talks">Talks</a><span aria-hidden="true"> · </span>
   <a href="#internships">Internships</a><span aria-hidden="true"> · </span>
@@ -73,7 +74,7 @@ redirect_from:
 
 
 
-## Patents & Standards
+## Patents
 
 - [数据传输方法、系统、设备、存储介质及程序产品](https://patents.google.com/patent/CN115834556B/) [CN115834556B, ZL202310152689.9] (Granted: 2023-05-12)  \
   _**吕格瑞**, 刘彦梅, 陈文韬, 杨馥榕, 郭虹宇, 陈颖_
@@ -99,10 +100,10 @@ redirect_from:
 - [CDN流量调度方法、系统、装置、存储介质](https://patents.google.com/patent/CN121442004A/) [CN121442004A] \
   _林川清, 梁阳光, 田语, **吕格瑞**, [武庆华](https://www.ict.ac.cn/sourcedb/cn/jssrck/202007/t20200715_5626158.html), [李振宇](https://zhenyulee.github.io/)_
 
-- [面向低时延视频流的自适应跨帧前向纠错方法、装置](https://eureka.patsnap.com/patent/CN122179059A) [CN122179059A] \
+- [面向低时延视频流的自适应跨帧前向纠错方法、装置](https://patents.google.com/patent/CN122179059A/) [CN122179059A] \
   _黄诗扬, **吕格瑞**, 赵员康, 张佳兴, 谭清月, [武庆华](https://www.ict.ac.cn/sourcedb/cn/jssrck/202007/t20200715_5626158.html), [李振宇](https://zhenyulee.github.io/)_
 
-- [一种面向解耦式媒体传输系统的带宽主动探测方法](https://eureka.patsnap.com/patent/CN122845476A) [CN122845476A] \
+- [一种面向解耦式媒体传输系统的带宽主动探测方法](https://patents.google.com/patent/CN122845476A/) [CN122845476A] \
   _谭清月, **吕格瑞**, [武庆华](https://www.ict.ac.cn/sourcedb/cn/jssrck/202007/t20200715_5626158.html), 张佳兴, 黄诗扬, 张修梁, [李振宇](https://zhenyulee.github.io/)_
 
 - 一种用于 MoQ 架构媒体传输系统的自适应调节装置 \
@@ -116,6 +117,16 @@ redirect_from:
 
 - 一种面向大模型推理的键值缓存的压缩管理方法 \
   _李子涵, [李振宇](https://zhenyulee.github.io/), 刘婷, 田语, **吕格瑞**_
+
+
+
+## Standards & Drafts {#standards-and-drafts}
+
+- [AEQ-Driven Semantic Transport Control for Real-Time Video Agents](https://datatracker.ietf.org/doc/draft-huang-aeq-driven-token-transport/) (IETF Draft) \
+  _Shiyang Huang, **Gerui Lv**, [Qinghua Wu](https://www.ict.ac.cn/sourcedb/cn/jssrck/202007/t20200715_5626158.html), [Zhenyu Li](https://zhenyulee.github.io/)_
+
+- [Token-Native Semantic Transport for Real-Time Video Agent Systems](https://datatracker.ietf.org/doc/draft-huang-visual-token-semantic-transport/) (IETF Draft) \
+  _Shiyang Huang, **Gerui Lv**, [Qinghua Wu](https://www.ict.ac.cn/sourcedb/cn/jssrck/202007/t20200715_5626158.html), [Zhenyu Li](https://zhenyulee.github.io/)_
 
 - [QoE-Driven Application-Transport Cooperation Requirements](https://datatracker.ietf.org/doc/draft-zhang-qoe-driven-transport-requirement/) (IETF Draft) \
   _Jiaxing Zhang, **Gerui Lv**, [Qinghua Wu](https://www.ict.ac.cn/sourcedb/cn/jssrck/202007/t20200715_5626158.html), [Zhenyu Li](https://zhenyulee.github.io/)_
