@@ -16,7 +16,7 @@ redirect_from:
   <a href="#talks">Talks</a><span aria-hidden="true"> · </span>
   <a href="#internships">Internships</a><span aria-hidden="true"> · </span>
   <a href="#teaching-experiences">Teaching</a><span aria-hidden="true"> · </span>
-  <a href="#reviewing-experiences">Reviewing</a>
+  <a href="#academic-service">Academic Service</a>
 </nav>
 
 <aside class="cv-writing-links" aria-label="Writing profiles">
@@ -193,7 +193,9 @@ redirect_from:
 
 
 
-## Reviewing Experiences
+## Academic Service {#academic-service}
+
+### Journal Reviewing
 
 - IEEE TMM (CCF A, JCR Q1)
 - IEEE TMC (CCF A, JCR Q1)
@@ -202,4 +204,9 @@ redirect_from:
 - Springer Nature Scientific Reports (JCR Q1)
 - IEEE Communications Letters (JCR Q2)
 - IEEE Access (JCR Q2)
+- Springer Nature Discover Artificial Intelligence
+
+### Conference Service
+
+- IEEE AIVTA TPC
 - ACM MobiCom Artifacts Evaluation
