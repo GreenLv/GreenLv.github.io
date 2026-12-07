@@ -121,7 +121,8 @@ redirect_from:
 - 基于智能体体验质量的视觉词元传输控制方法及装置 \
   _黄诗扬, **吕格瑞**, 谭清月, 张修梁, [武庆华](https://www.ict.ac.cn/sourcedb/cn/jssrck/202007/t20200715_5626158.html), [李振宇](https://zhenyulee.github.io/)_
 
-- 一种面向实时视频智能体推理系统的基于视觉Token的语义传输方法
+- 一种面向实时视频智能体推理系统的基于视觉Token的语义传输方法 \
+  _黄诗扬, **吕格瑞**, 谭清月, 张修梁, [武庆华](https://www.ict.ac.cn/sourcedb/cn/jssrck/202007/t20200715_5626158.html), [李振宇](https://zhenyulee.github.io/)_
 
 
 
