@@ -106,7 +106,7 @@ redirect_from:
 - [一种面向解耦式媒体传输系统的带宽主动探测方法](https://patents.google.com/patent/CN122845476A/) [CN122845476A] \
   _谭清月, **吕格瑞**, [武庆华](https://www.ict.ac.cn/sourcedb/cn/jssrck/202007/t20200715_5626158.html), 张佳兴, 黄诗扬, 张修梁, [李振宇](https://zhenyulee.github.io/)_
 
-- 一种用于 MoQ 架构媒体传输系统的自适应调节装置 \
+- 一种用于 MoQ 架构媒体传输系统的自适应调节装置 [CN123055691A] \
   _谭清月, **吕格瑞**, [武庆华](https://www.ict.ac.cn/sourcedb/cn/jssrck/202007/t20200715_5626158.html), 张佳兴, 黄诗扬, 张修梁, [李振宇](https://zhenyulee.github.io/)_
 
 - 一种面向多智能体系统的键值缓存通信方法 \
@@ -117,6 +117,11 @@ redirect_from:
 
 - 一种面向大模型推理的键值缓存的压缩管理方法 \
   _李子涵, [李振宇](https://zhenyulee.github.io/), 刘婷, 田语, **吕格瑞**_
+
+- 基于智能体体验质量的视觉词元传输控制方法及装置 \
+  _黄诗扬, **吕格瑞**, 谭清月, 张修梁, [武庆华](https://www.ict.ac.cn/sourcedb/cn/jssrck/202007/t20200715_5626158.html), [李振宇](https://zhenyulee.github.io/)_
+
+- 一种面向实时视频智能体推理系统的基于视觉Token的语义传输方法
 
 
 
