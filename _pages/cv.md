@@ -148,6 +148,7 @@ redirect_from:
 | Chuanqing Lin<sup>\*</sup> | 2018–2026 | Internet Architecture (CDN) | CN'26, CoNEXT'25 | Huawei |
 | Jiaxing Zhang<sup>\#</sup> | 2020–2026 | Video Streaming; Network Protocols | RTSS'25, NSDI'24 | Alibaba (AliStar) |
 | Yuankang Zhao<sup>\*</sup> | 2019–2026 | Video Streaming; Network Protocols | ATC'25, TOMM'25, NOSSDAV'24 (Best Paper) | Alibaba (T-Star) |
+| Yu Tian<sup>\#</sup> | | Large-Scale Live Streaming Delivery | EuroSys'26, CoNEXT'25, IMC'24 | |
 
 </div>
 
