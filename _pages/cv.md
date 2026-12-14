@@ -143,12 +143,12 @@ redirect_from:
 
 <div class="cv-alumni-table" markdown="1">
 
-| Name | Period | Research Interests | Main Publications | First Position |
-|------|--------|--------------------|-----------------------|----------------|
-| Chuanqing Lin<sup>\*</sup> | 2018–2026 | Internet Architecture (CDN) | CN'26, CoNEXT'25 | Huawei |
-| Jiaxing Zhang<sup>\#</sup> | 2020–2026 | Video Streaming; Network Protocols | RTSS'25, NSDI'24 | Alibaba (AliStar) |
-| Yuankang Zhao<sup>\*</sup> | 2019–2026 | Video Streaming; Network Protocols | ATC'25, TOMM'25, NOSSDAV'24 (Best Paper) | Alibaba (T-Star) |
-| Yu Tian<sup>\#</sup> | 2021–2026 | Large-Scale Live Streaming Delivery | EuroSys'26, CoNEXT'25, IMC'24 | |
+| Name | Degree | Period | Research Interests | Main Publications | First Position |
+|------|--------|--------|--------------------|-------------------|----------------|
+| Chuanqing Lin<sup>\*</sup> | PhD | 2018–2026 | Internet Architecture (CDN) | CN'26, CoNEXT'25 | Huawei |
+| Jiaxing Zhang<sup>\#</sup> | PhD | 2020–2026 | Video Streaming; Network Protocols | RTSS'25, NSDI'24 | Alibaba (AliStar) |
+| Yuankang Zhao<sup>\*</sup> | PhD | 2019–2026 | Video Streaming; Network Protocols | ATC'25, TOMM'25, NOSSDAV'24 (Best Paper) | Alibaba (T-Star) |
+| Yu Tian<sup>\#</sup> | PhD | 2021–2026 | Large-Scale Live Streaming Delivery | EuroSys'26, CoNEXT'25, IMC'24 | TBD |
 
 </div>
 
