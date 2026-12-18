@@ -200,7 +200,8 @@ redirect_from:
 
 - IEEE TMM (CCF A, JCR Q1)
 - IEEE TMC (CCF A, JCR Q1)
-- Taylor&Francis IJHCI (CCF B, JCR Q1)
+- ACM TOMM (CCF B, JCR Q1)
+- Taylor & Francis IJHCI (CCF B, JCR Q1)
 - Springer Nature Multimedia Systems (CCF C, JCR Q2)
 - Springer Nature Scientific Reports (JCR Q1)
 - IEEE Communications Letters (JCR Q2)
